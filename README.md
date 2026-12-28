@@ -1,2 +1,7 @@
 # holamundo
-Repositorio de prueba con GitHub
+
+Primer repositorio de prueba en GitHub: un "hola mundo" en Python.
+
+```shell
+python main.py
+```
